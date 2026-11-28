@@ -3409,6 +3409,7 @@ class UltrakillRules:
                 lambda state: (
                     good_weapon(state)
                     and slide(state)
+                    and can_break_idol_or_deathcatcher(state)
                     and can_break_gutterman_shield(state)
                 ),
 
@@ -3428,6 +3429,7 @@ class UltrakillRules:
                         and arm2(state)
                         and skull(state, "8-3", "Blue")
                     )
+                    and can_break_idol_or_deathcatcher(state)
                     and can_break_gutterman_shield(state)
                 ),
 
@@ -3447,6 +3449,7 @@ class UltrakillRules:
                         and arm2(state)
                         and skull(state, "8-3", "Blue")
                     )
+                    and can_break_idol_or_deathcatcher(state)
                     and can_break_gutterman_shield(state)
                 ),
 
@@ -3467,6 +3470,7 @@ class UltrakillRules:
                         and arm2(state)
                         and skull(state, "8-3", "Blue")
                     )
+                    and can_break_idol_or_deathcatcher(state)
                     and can_break_gutterman_shield(state)
                 ),
 
@@ -3484,6 +3488,7 @@ class UltrakillRules:
                     )
                     and arm2(state)
                     and skull(state, "8-3", "Blue")
+                    and can_break_idol_or_deathcatcher(state)
                     and can_break_gutterman_shield(state)
                 ),
 
