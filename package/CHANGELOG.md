@@ -1,3 +1,10 @@
+## 3.5.7
+
+- Fixed incorrect logic for clearing 3-2.
+- Fixed incorrect logic for Idols in 8-1.
+- Fixed incorrect logic for Deathcatchers in 8-3. [#55](https://github.com/TRPG0/ArchipelagoULTRAKILL/pull/55)
+- Fixed incorrect Gutterman shield logic for various enemy checks. [#53](https://github.com/TRPG0/ArchipelagoULTRAKILL/pull/53)
+
 ## 3.5.6
 
 - Fixed a logic issue for 0-2: Secret 3. [#49](https://github.com/TRPG0/ArchipelagoULTRAKILL/pull/49)

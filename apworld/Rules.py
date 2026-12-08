@@ -2252,12 +2252,15 @@ class UltrakillRules:
             # 3-2
             "Cleared 3-2":
                 lambda state: (
-                    (
-                        options.speedrunner_logic
-                        and rock0_fire2(state)
+                    good_weapon(state)
+                    and (
+                        (
+                            options.speedrunner_logic
+                            and rock0_fire2(state)
+                        )
+                        or slide(state)
+                        or naialt_any(state)
                     )
-                    or slide(state)
-                    or naialt_any(state)
                 ),
 
             "3-2: Drop Gabriel in a pit":
@@ -3168,6 +3171,7 @@ class UltrakillRules:
                         )
                     )
                     and can_break_gutterman_shield(state)
+                    and can_break_idol_or_deathcatcher(state)
                 ),
 
             "8-1: Secret #5":
@@ -3201,6 +3205,7 @@ class UltrakillRules:
                         or stamina(state, 2)
                     )
                     and can_break_gutterman_shield(state)
+                    and can_break_idol_or_deathcatcher(state)
                 ),
 
             "Cleared 8-1":
@@ -3227,6 +3232,7 @@ class UltrakillRules:
                         )
                     )
                     and can_break_gutterman_shield(state)
+                    and can_break_idol_or_deathcatcher(state)
                 ),
 
             "8-1: Parry a Providence":
@@ -3257,6 +3263,7 @@ class UltrakillRules:
                         or sho_any(state)
                     )
                     and can_break_gutterman_shield(state)
+                    and can_break_idol_or_deathcatcher(state)
                 ),
 
             "8-1: Perfect Rank":
@@ -3283,6 +3290,7 @@ class UltrakillRules:
                         )
                     )
                     and can_break_gutterman_shield(state)
+                    and can_break_idol_or_deathcatcher(state)
                 ),
 
             # 8-2
@@ -4969,8 +4977,8 @@ class UltrakillRules:
                     )
                     or (
                         can_reach_level(state, "Enemy: Cerberus", "7-2")
-                        and arm2(state)
                         and can_break_gutterman_shield(state)
+                        and arm2(state)
                     )
                     or can_reach_level(state, "Enemy: Cerberus", "7-3")
                     or (

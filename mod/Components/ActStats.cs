@@ -30,7 +30,8 @@ namespace ArchipelagoULTRAKILL.Components
 
         public void CheckDataExists()
         {
-            dataExists = Core.DataExists() && !(Core.TestMode ?? false);
+            if (Core.TestMode ?? false) dataExists = false;
+            else dataExists = Core.DataExists();
         }
 
         public void Init(int start, int end, bool special = false)
